@@ -10,19 +10,14 @@ from AquaOS.System.sensor_manager import SensorManager
 from AquaOS.System.swarm_manager import SwarmManager
 from AquaOS.System.unix_monitor import unix_monitor
 
-
-
 # Initialize Modules
-
 battery = BatteryManager()
 sensor = SensorManager()
 scheduler = TaskScheduler()
 swarm = SwarmManager()
 emergency = Emergency_Handler()
 
-
 # Initialize Rover Controller
-
 rover = RoverController(
     battery,
     sensor,
@@ -31,9 +26,7 @@ rover = RoverController(
     emergency
 )
 
-
 # Main Menu
-
 CYAN = "\033[1;36m"
 GREEN = "\033[1;32m"
 YELLOW = "\033[1;33m"
@@ -54,63 +47,34 @@ while True:
     print(f"{GRAY}│ {RED}7.{NC} {WHITE}Exit{NC}                                           {GRAY}│{NC}")
     print(f"{GRAY}└───────────────────────────────────────────────────┘{NC}")
 
-
     choice = input("Enter Choice: ").strip()
-
     print(f"DEBUG: choice = {repr(choice)}")
-
     # Deploy Rover
-
     if choice == "1":
-
         rover.set_location_depth()
-
     # Add Task
-
     elif choice == "2":
-
         rover.add_task()
-
     # Mission Control
-
     elif choice == "3":
-
         rover.mission_control()
-
     # Sensor Monitor
-
     elif choice == "4":
-
         sensor.read_sensors()
-
     # Battery
-
     elif choice == "5":
-
         battery.show_battery()
-
         answer = input(
             "Recharge battery to 100%? (y/n): "
         ).strip().lower()
-
         if answer == "y":
-
             battery.recharge(100)
-
     # Unix System Monitor
-
     elif choice == "6":
-
         unix_monitor(rover)
-
     # Exit
-
     elif choice == "7":
-
         print("\nExiting AquaOS...")
-
         break
-
     else:
-
         print("\nInvalid Choice!")
