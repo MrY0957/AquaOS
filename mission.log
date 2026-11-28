@@ -1,0 +1,145 @@
+2026-11-28 14:27:21.950398 - Rover deployed at 23 34  345N, Depth 34m
+2026-11-28 14:27:25.880243 - Task added: AquaMine
+2026-11-28 14:27:33.495558 - Mission Started
+2026-11-28 14:28:00.497304 - WARNING at 23 34  345N
+2026-11-28 14:28:30.499236 - CRITICAL EMERGENCY at 23 34  345N
+2026-11-28 14:28:30.499304 - Emergency Mission Terminated
+2026-11-28 14:30:48.893350 - Rover deployed at 23 12 233N, Depth 45m
+2026-11-28 14:30:58.077331 - Task added: OceanBuild
+2026-11-28 14:31:03.316256 - Task added: AquaMine
+2026-11-28 14:31:15.628502 - Mission Started
+2026-11-28 14:31:41.130139 - WARNING at 23 12 233N
+2026-11-28 14:32:11.132072 - CRITICAL EMERGENCY at 23 12 233N
+2026-11-28 14:32:11.132157 - Emergency Mission Terminated
+2026-11-28 15:04:54.885706 - Rover deployed at 23 12 234N, Depth 200m
+2026-11-28 15:05:17.839751 - Task added: OceanBuild
+2026-11-28 15:05:24.465757 - Mission Started
+2026-11-28 15:05:25.966012 - WARNING at 23 12 234N
+2026-11-28 15:05:55.968043 - CRITICAL EMERGENCY at 23 12 234N
+2026-11-28 15:05:55.968129 - Emergency Mission Terminated
+2026-11-28 15:17:02.762839 - Rover deployed at 23 32 234N, Depth 234m
+2026-11-28 15:17:09.752737 - Task added: AquaMine
+2026-11-28 15:18:14.106693 - Mission Started
+2026-11-28 15:21:03.204394 - Rover deployed at 23 12 123N, Depth 124m
+2026-11-28 15:21:08.144356 - Task added: AquaMine
+2026-11-28 15:21:10.571396 - Task added: OceanBuild
+2026-11-28 15:21:12.730329 - Task added: HydroSwarm
+2026-11-28 15:21:35.546470 - Mission Started
+2026-11-28 15:21:49.047464 - WARNING at 23 12 123N
+2026-11-28 15:22:19.049549 - CRITICAL EMERGENCY at 23 12 123N
+2026-11-28 15:22:19.049639 - Emergency Mission Terminated
+2026-11-28 15:22:39.316211 - Task added: HydroSwarm
+2026-11-28 15:22:45.004185 - Mission Started
+2026-11-28 15:22:58.505188 - WARNING at 23 12 123N
+2026-11-28 15:23:28.507380 - CRITICAL EMERGENCY at 23 12 123N
+2026-11-28 15:23:28.507534 - Emergency Mission Terminated
+2026-11-28 15:36:33.062760 - Rover deployed for 10 23 122N at target depth 145m
+2026-11-28 15:37:08.475692 - Task added: aquamine
+2026-11-28 15:37:21.255683 - Starting gravity descent to 145m (0% battery used)
+2026-11-28 15:37:25.256226 - Target depth 145m reached. Rover systems activated.
+2026-11-28 15:37:29.656787 - Task completed: aquamine
+2026-11-28 15:37:30.656957 - Rover returned to Base: All Tasks Completed Safely
+2026-11-28 15:44:56.037987 - Rover deployed at 23 23 123E, Depth 222m
+2026-11-28 15:45:08.576997 - Task added: OceanBuild
+2026-11-28 15:45:18.182972 - Task added: AquaMine
+2026-11-28 15:45:28.352006 - Mission Started
+2026-11-28 15:45:29.852248 - WARNING RETURN at 23 23 123E (P:108 ATM, T:13C)
+2026-11-28 15:45:31.352482 - WARNING RETURN at 23 23 123E (P:109 ATM, T:13C)
+2026-11-28 15:45:32.852717 - WARNING RETURN at 23 23 123E (P:110 ATM, T:13C)
+2026-11-28 15:45:34.352949 - WARNING RETURN at 23 23 123E (P:111 ATM, T:13C)
+2026-11-28 15:45:35.853170 - WARNING RETURN at 23 23 123E (P:112 ATM, T:13C)
+2026-11-28 15:45:37.353372 - WARNING RETURN at 23 23 123E (P:113 ATM, T:13C)
+2026-11-28 15:45:38.853527 - WARNING RETURN at 23 23 123E (P:114 ATM, T:13C)
+2026-11-28 15:45:40.353732 - WARNING RETURN at 23 23 123E (P:115 ATM, T:13C)
+2026-11-28 15:45:41.853969 - WARNING RETURN at 23 23 123E (P:116 ATM, T:13C)
+2026-11-28 15:45:43.354204 - WARNING RETURN at 23 23 123E (P:117 ATM, T:13C)
+2026-11-28 15:45:44.854424 - WARNING RETURN at 23 23 123E (P:118 ATM, T:13C)
+2026-11-28 15:45:46.354636 - WARNING RETURN at 23 23 123E (P:119 ATM, T:13C)
+2026-11-28 15:45:47.854845 - WARNING RETURN at 23 23 123E (P:120 ATM, T:13C)
+2026-11-28 15:45:49.355048 - WARNING RETURN at 23 23 123E (P:121 ATM, T:13C)
+2026-11-28 15:45:50.855253 - WARNING RETURN at 23 23 123E (P:122 ATM, T:13C)
+2026-11-28 15:45:52.355453 - WARNING RETURN at 23 23 123E (P:123 ATM, T:13C)
+2026-11-28 15:45:53.855671 - WARNING RETURN at 23 23 123E (P:124 ATM, T:13C)
+2026-11-28 15:45:55.355869 - WARNING RETURN at 23 23 123E (P:125 ATM, T:13C)
+2026-11-28 15:45:56.856086 - CRITICAL EMERGENCY at 23 23 123E (P:126 ATM, T:13C)
+2026-11-28 15:45:56.856159 - Emergency Mission Terminated
+2026-11-28 15:55:36.187116 - Rover coordinates set at 34 32 234N, Depth 222m
+2026-11-28 15:55:46.496144 - Task added: AquaMine [1 Dedicated Rover]
+2026-11-28 15:56:01.679225 - Mission Started
+2026-11-28 15:56:03.679570 - WARNING RETURN at 34 32 234N (P:108 ATM, T:13C)
+2026-11-28 15:56:03.679714 - Mission Completed
+2026-11-28 16:10:18.193098 - Rover target set at 12 23 234N, Depth 234m
+2026-11-28 16:10:23.564104 - Task added: OceanBuild
+2026-11-28 16:10:31.341216 - Mission Started
+2026-11-28 16:10:33.641645 - WARNING RETURN at 12 23 234N (P:109 ATM, T:13C)
+2026-11-28 16:11:15.508205 - Rover deployed at 23 23 123N, Depth 234m
+2026-11-28 16:11:24.545094 - Task added: AquaMine
+2026-11-28 16:11:38.321159 - Mission Started
+2026-11-28 16:11:40.521561 - WARNING RETURN at 23 23 123N (P:109 ATM, T:13C)
+2026-11-28 16:11:42.521913 - WARNING RETURN: Returned Safely on Warning
+2026-11-28 16:12:43.475207 - Task added: OceanBuild
+2026-11-28 16:12:47.626174 - Mission Started
+2026-11-28 16:12:49.826634 - WARNING RETURN at 23 23 123N (P:109 ATM, T:13C)
+2026-11-28 16:12:51.826977 - WARNING RETURN: Returned Safely on Warning
+2026-11-28 16:13:34.216244 - Task added: HydroSwarm
+2026-11-28 16:13:43.591163 - Mission Started
+2026-11-28 16:13:45.791541 - WARNING RETURN at 23 23 123N (P:109 ATM, T:13C)
+2026-11-28 16:13:47.791862 - WARNING RETURN: Returned Safely on Warning
+2026-11-28 16:15:42.608259 - Rover deployed at 23 45 765E, Depth 120m
+2026-11-28 16:15:53.684221 - Task added: AquaMine
+2026-11-28 16:16:00.413218 - Mission Started
+2026-11-28 16:16:02.613589 - WARNING RETURN at 23 45 765E (P:98 ATM, T:16C)
+2026-11-28 16:16:04.613919 - WARNING RETURN: Returned Safely on Warning
+2026-11-28 16:25:10.436212 - Rover deployed at 23 23 456N, Depth 234m
+2026-11-28 16:25:18.120212 - Task added: AquaMine
+2026-11-28 16:25:30.651173 - Mission Started
+2026-11-28 16:25:49.252901 - WARNING RETURN: Returned Safely on Warning
+2026-11-28 16:41:01.481128 - Rover deployed at 23 45 567N, Depth 234m
+2026-11-28 16:41:26.036202 - Task added: AquaMine
+2026-11-28 16:41:43.830267 - Task added: HydroSwarm
+2026-11-28 16:41:52.511303 - Mission Started
+2026-11-28 16:41:56.511900 - BATTERY RETURN: Returned Due to Low Battery
+2026-11-28 16:46:20.864662 - Rover deployed at 23 23 234N, Depth 234m
+2026-11-28 16:46:24.810781 - Task added: AquaMine
+2026-11-28 16:46:36.068709 - Mission Started
+2026-11-28 16:46:38.069060 - All Missions Completed
+2026-11-28 16:46:39.069301 - All Missions Completed
+2026-11-28 16:46:40.069521 - All Missions Completed
+2026-11-28 16:46:41.069747 - All Missions Completed
+2026-11-28 16:46:42.069954 - All Missions Completed
+2026-11-28 16:46:43.070161 - All Missions Completed
+2026-11-28 16:46:44.070364 - All Missions Completed
+2026-11-28 16:46:45.070582 - All Missions Completed
+2026-11-28 16:46:46.070783 - All Missions Completed
+2026-11-28 16:46:47.070977 - All Missions Completed
+2026-11-28 16:46:48.071161 - All Missions Completed
+2026-11-28 16:46:49.071362 - All Missions Completed
+2026-11-28 16:46:50.071591 - All Missions Completed
+2026-11-28 16:46:51.071782 - All Missions Completed
+2026-11-28 16:46:52.071966 - All Missions Completed
+2026-11-28 16:46:55.072481 - BATTERY RETURN: Returned Due to Low Battery
+2026-11-28 16:50:44.997991 - Rover deployed at 34 23 123N, Depth 323m
+2026-11-28 16:50:51.708981 - Task added: AquaMine
+2026-11-28 16:50:57.318938 - Mission Started
+2026-11-28 16:51:12.598972 - Mission in WAITING state at 3h
+2026-11-28 16:51:18.470003 - Task added: OceanBuild
+2026-11-28 17:02:09.539260 - Rover deployed at 23 23 344N, Depth 234m
+2026-11-28 17:02:14.404280 - Task added: AquaMine
+2026-11-28 17:02:21.082277 - Mission Started for READY tasks: ['AquaMine']
+2026-11-28 17:02:39.180328 - AquaMine placed in WAITING state at 3h
+2026-11-28 17:02:44.976336 - Task added: HydroSwarm
+2026-11-28 17:02:51.472319 - Mission Started for READY tasks: ['HydroSwarm']
+2026-11-28 17:03:09.765793 - HydroSwarm 100% completed and returned to base
+2026-11-28 17:04:05.870324 - Mission Resumed for WAITING tasks: ['AquaMine']
+2026-11-28 17:04:09.870885 - AquaMine 100% completed and returned to base
+2026-11-28 17:04:09.871048 - All Missions Completed
+2026-11-28 17:19:07.616046 - Rover deployed at 23 34 345N, Depth 234m
+2026-11-28 17:19:12.427065 - Task added: AquaMine
+2026-11-28 17:19:19.375066 - Mission Started for READY tasks: ['AquaMine']
+2026-11-28 17:19:31.493071 - AquaMine placed in WAITING state at 3h
+2026-11-28 17:19:49.100175 - Task added: HydroSwarm
+2026-11-28 17:20:34.364134 - Mission Started for READY tasks: ['HydroSwarm']
+2026-11-28 17:20:55.451705 - HydroSwarm 100% completed and returned to base
+2026-11-28 17:21:11.518188 - Mission Resumed for WAITING tasks: ['AquaMine']
+2026-11-28 17:21:15.518738 - AquaMine 100% completed and returned to base
+2026-11-28 17:21:15.518856 - All Missions Completed
