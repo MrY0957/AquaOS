@@ -32,12 +32,20 @@ echo %GRAY%│%GREEN%  ::^|^|^|^|^|::    .::^|^|^|^|^|^|^|::.  .::^|^|^|^|^|^|^|
 echo %GRAY%│%YELLOW%  ''::^|::''      '::^|^|^|::'      ''::::^|::::''      '::^|^|^|::'      ''::^|::''    %GRAY%│%NC%
 echo %GRAY%└───────────────────────────────────────────────────────────────────────────────┘%NC%
 
-:: 3. Left & Right Panels: Onboard Resource Bars (btop style)
+:: 3. Detect Python Executable (supports both 'python' and Windows 'py' launcher)
 set "PY_VER=Missing"
+set "PY_CMD=python"
 for /f "delims=" %%v in ('python --version 2^>nul') do set "PY_VER=%%v"
+if "%PY_VER%"=="Missing" (
+    for /f "delims=" %%v in ('py --version 2^>nul') do (
+        set "PY_VER=%%v"
+        set "PY_CMD=py"
+    )
+)
 set "PY_PAD=%PY_VER%                       "
 set "PY_PAD=%PY_PAD:~0,23%"
 
+:: Left & Right Panels: Onboard Resource Bars (btop style)
 echo %GRAY%┌─%YELLOW%onboard resources%GRAY%───────────────────────┐ ┌─%BLUE%kernel boot verification%GRAY%──────────┐%NC%
 echo %GRAY%│%WHITE% Mem : %GREEN%████████████%GRAY%░░░░░░░░ %CYAN%60%% (308MB) %GRAY%│ │ %WHITE%Runtime : %GREEN%%PY_PAD% %GRAY%│%NC%
 echo %GRAY%│%WHITE% Disk: %MAGENTA%██████%GRAY%░░░░░░░░░░░░░░ %CYAN%30%% (610MB) %GRAY%│ │ %WHITE%Log File: %GREEN%mission.log [READY]      %GRAY%│%NC%
@@ -93,7 +101,7 @@ if not exist "AquaOS\System\__init__.py" type nul > "AquaOS\System\__init__.py"
 if not exist "mission.log" type nul > "mission.log"
 
 if "%PY_VER%"=="Missing" (
-    echo %RED%[ERROR] Python is not installed!%NC%
+    echo %RED%[ERROR] Python is not installed or not in PATH!%NC%
     pause
     exit /b 1
 )
@@ -109,6 +117,5 @@ echo.
 timeout /t 1 /nobreak >nul
 
 :: 7. Launch Main AquaOS Interface
-python main.py
+%PY_CMD% main.py
 pause
-
