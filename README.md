@@ -56,7 +56,7 @@ AquaOS provides an educational environment for understanding how different syste
 
 <!-- Replace these example filenames with the actual image filenames -->
 
-<img src="AquaOS/Image%20of%20AquaOS%20preview/aquaos-banner.png" width="100%" alt="AquaOS Project Banner">
+<img src="Image of AquaOS preview/AquaOS_Autonomous Deep-Sea Command Center.png" width="100%" alt="AquaOS Project">
 
 **AquaOS — Underwater Mission Control Environment**
 
