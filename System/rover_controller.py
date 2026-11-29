@@ -1,5 +1,5 @@
 import time
-from AquaOS.Manager.mission_log import log_event
+from Manager.mission_log import log_event
 
 
 class RoverController:

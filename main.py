@@ -1,14 +1,14 @@
 # Manager Modules
-from AquaOS.Manager.battery_manager import BatteryManager
-from AquaOS.Manager.emergency_handler import Emergency_Handler
-from AquaOS.Manager.mission_log import log_event
-from AquaOS.Manager.task_scheduler import TaskScheduler
+from Manager.battery_manager import BatteryManager
+from Manager.emergency_handler import Emergency_Handler
+from Manager.mission_log import log_event
+from Manager.task_scheduler import TaskScheduler
 
 # System Modules
-from AquaOS.System.rover_controller import RoverController
-from AquaOS.System.sensor_manager import SensorManager
-from AquaOS.System.swarm_manager import SwarmManager
-from AquaOS.System.unix_monitor import unix_monitor
+from System.rover_controller import RoverController
+from System.sensor_manager import SensorManager
+from System.swarm_manager import SwarmManager
+from System.unix_monitor import unix_monitor
 
 # Initialize Modules
 battery = BatteryManager()

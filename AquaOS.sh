@@ -49,14 +49,14 @@ echo -e "${GRAY}├────────────────────�
 
 REQUIRED_FILES=(
     "main.py|KERNEL"
-    "AquaOS/Manager/battery_manager.py|MANAGER"
-    "AquaOS/Manager/emergency_handler.py|MANAGER"
-    "AquaOS/Manager/mission_log.py|MANAGER"
-    "AquaOS/Manager/task_scheduler.py|MANAGER"
-    "AquaOS/System/rover_controller.py|SYSTEM"
-    "AquaOS/System/sensor_manager.py|SYSTEM"
-    "AquaOS/System/swarm_manager.py|SYSTEM"
-    "AquaOS/System/unix_monitor.py|SYSTEM"
+    "Manager/battery_manager.py|MANAGER"
+    "Manager/emergency_handler.py|MANAGER"
+    "Manager/mission_log.py|MANAGER"
+    "Manager/task_scheduler.py|MANAGER"
+    "System/rover_controller.py|SYSTEM"
+    "System/sensor_manager.py|SYSTEM"
+    "System/swarm_manager.py|SYSTEM"
+    "System/unix_monitor.py|SYSTEM"
 )
 
 pid=101
@@ -77,7 +77,7 @@ done
 echo -e "${GRAY}└───────────────────────────────────────────────────────────────────────────────┘${NC}"
 
 # 5. Package & Log Initialization
-touch AquaOS/__init__.py AquaOS/Manager/__init__.py AquaOS/System/__init__.py
+touch __init__.py Manager/__init__.py System/__init__.py
 touch mission.log
 
 if ! command -v python3 &> /dev/null; then
