@@ -502,35 +502,20 @@ AquaOS/
 - Terminal access
 - No external Python packages required for the described implementation
 
-### Step 1 — Clone the Repository
+## 🚀 How to Clone & Run
 
+### 🐧 Linux / macOS
 ```bash
-git clone https://github.com/MrY0957/AquaOS.git
+git clone https://github.com && cd AquaOS && bash AquaOS.sh
 ```
 
-### Step 2 — Enter the Project Directory
-
-```bash
-cd AquaOS
+### 🪟 Windows (CMD / PowerShell)
+```cmd
+git clone https://github.com && cd AquaOS && AquaOS.bat
 ```
 
-If the Python application is inside the nested `AquaOS` folder:
+> **💡 Tip (Windows):** Once cloned, you can also open the `AquaOS` folder and simply **double-click `AquaOS.bat`** anytime to launch AquaOS without using the terminal.
 
-```bash
-cd AquaOS
-```
-
-### Step 3 — Verify Python
-
-```bash
-python3 --version
-```
-
-### Step 4 — Run AquaOS
-
-```bash
-python3 main.py
-```
 
 ---
 
