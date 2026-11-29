@@ -215,54 +215,114 @@ One of the key features of AquaOS is its ability to execute actual Linux/Unix co
 | `date` | Display system date and time |
 | `uname -a` | Display Linux system information |
 | `whoami` | Display current username |
+# 8. 🖥️ Unix System Monitor
+
+AquaOS integrates real Unix commands to monitor the host Linux system.
+
+| Command | Function |
+|---|---|
+| `free -h` | Display memory usage |
+| `df -h` | Display disk usage |
+| `ps aux` | Display running processes |
+| `uptime` | Display system uptime |
+| `tail` | Display recent log entries |
+
+> Unix monitoring commands operate on the actual Linux host system.
+> Mission operations are simulated within the AquaOS application.
 
 ---
 
+
+---
+# 🏗️ System Architecture
+
+AquaOS uses a modular architecture where each component is responsible
+for a specific operation.
+
+```mermaid
+flowchart TD
+
+    A["🌊 AquaOS Main Interface"]
+
+    A --> B["Mission Management"]
+    A --> C["Sensor Manager"]
+    A --> D["Task Scheduler"]
+    A --> E["Swarm Manager"]
+    A --> F["Emergency Handler"]
+    A --> G["Unix System Monitor"]
+    A --> H["Mission Logger"]
+
+    B --> I["Battery Manager"]
+    D --> I
+
+    B --> J["Mission Execution"]
+    E --> J
+    F --> J
+
+    G --> K["Linux Host System"]
+
+    K --> L["Memory Monitoring"]
+    K --> M["Disk Monitoring"]
+    K --> N["Process Monitoring"]
+    K --> O["System Information"]
+
+    H --> P["mission.log"]
+
+    classDef main fill:#075985,color:#ffffff,stroke:#38bdf8
+    classDef module fill:#164e63,color:#ffffff,stroke:#67e8f9
+    classDef system fill:#1e293b,color:#ffffff,stroke:#64748b
+
+    class A main
+    class B,C,D,E,F,G,H,I,J module
+    class K,L,M,N,O,P system
+```
+
+## 🔍 Architecture Overview
+
+| Component | Responsibility |
+|---|---|
+| `main.py` | Main interface and application coordination |
+| `battery_manager.py` | Simulated battery resource management |
+| `sensor_manager.py` | Sensor-related operations |
+| `task_scheduler.py` | Priority-based task scheduling |
+| `swarm_manager.py` | Swarm coordination |
+| `emergency_handler.py` | Emergency handling |
+| `mission_log.py` | Mission activity logging |
+| `unix_monitor.py` | Linux system monitoring |
+
+---
 ## 🏗️ 05. System Architecture
 
 AquaOS follows a modular four-layer architecture.
+flowchart TD
+    %% Top Node
+    A["🌊 AQUAOS<br/>Underwater Mission Control Center"]
 
-```text
-                 🌊 AQUAOS
-       Underwater Mission Control Center
-                       |
-        +--------------+--------------+
-        |                             |
-        v                             v
-   USER INTERFACE              MAIN CONTROL
-      main.py                  CLI Menu
-        |
-        v
-   MISSION MANAGEMENT
-        |
-   +----+----------+-----------+
-   |               |           |
-   v               v           v
- AquaMine       OceanBuild  HydroSwarm
-   |               |           |
-   +---------------+-----------+
-                   |
-                   v
-       SYSTEM & RESOURCE MANAGEMENT
-                   |
-       +-----------+-----------+
-       |           |           |
-       v           v           v
-    Battery     Sensors    Emergency
-    Manager     Manager    Handler
-       |           |           |
-       +-----------+-----------+
-                   |
-          +--------+--------+
-          |                 |
-          v                 v
-     Mission Logger    Unix Monitor
-                            |
-                            v
-                    subprocess.run()
-                            |
-                            v
-                    Linux / Unix OS
+    %% UI & Control Layer
+    A --> B["USER INTERFACE<br/>(main.py)"]
+    A --> C["MAIN CONTROL<br/>(CLI Menu)"]
+    B <--> C
+
+    %% Mission Management Layer
+    C --> D["MISSION MANAGEMENT<br/>(task_scheduler.py)"]
+    D --> E1["AquaMine<br/>(rover_controller.py)"]
+    D --> E2["OceanBuild<br/>(rover_controller.py)"]
+    D --> E3["HydroSwarm<br/>(swarm_manager.py)"]
+
+    %% System & Resource Management Layer
+    E1 & E2 & E3 --> F["SYSTEM & RESOURCE MANAGEMENT"]
+    F --> G1["Battery Manager<br/>(battery_manager.py)"]
+    F --> G2["Sensors Manager<br/>(sensor_manager.py)"]
+    F --> G3["Emergency Handler<br/>(emergency_handler.py)"]
+
+    %% Telemetry & OS Interface Layer
+    G1 & G2 & G3 --> H1["Mission Logger<br/>(mission_log.py -> mission.log)"]
+    G1 & G2 & G3 --> H2["Unix Monitor<br/>(unix_monitor.py)"]
+
+    %% Kernel Execution Layer
+    H2 --> I["subprocess.run([...])"]
+    I --> J["Linux / Unix OS Kernel"]
+
 ```
 
 ### Architecture Layers
@@ -282,29 +342,65 @@ AquaOS connects Python with the host operating system through the `subprocess` m
 
 ### Execution Flow
 
-```text
-AquaOS Main Menu
-       |
-       v
-Unix System Monitor
-       |
-       v
-unix_monitor.py
-       |
-       v
-subprocess.run([...])
-       |
-       v
-Linux Executes Command
-       |
-       v
-Command Output Captured
-       |
-       v
-Output Displayed in AquaOS
+# 🔄 Mission Workflow
+
+```mermaid
+flowchart TD
+
+    A["Start AquaOS"] --> B["Main Menu"]
+
+    B --> C["Select Mission"]
+
+    C --> D["Create Mission Task"]
+
+    D --> E["Task Scheduler"]
+
+    E --> F["Execute Mission"]
+
+    F --> G["Update Battery"]
+
+    G --> H["Log Mission Event"]
+
+    H --> I["Return to Main Menu"]
+
+    I --> B
+
+    B --> J["Unix System Monitor"]
+
+    J --> K["Execute Linux Commands"]
+
+    K --> L["Display System Information"]
+
+    L --> I
+
+    B --> M["Exit AquaOS"]
+
+    classDef start fill:#0891b2,color:#ffffff
+    classDef process fill:#164e63,color:#ffffff
+    classDef stop fill:#334155,color:#ffffff
+
+    class A start
+    class B,C,D,E,F,G,H,I,J,K,L process
+    class M stop
 ```
 
-### Example Implementation
+---
+
+## 🖥️ Unix System Monitor Architecture
+
+AquaOS integrates with the host Unix/Linux kernel using Python's `subprocess` module to execute diagnostic commands safely and capture output in real time:
+
+```mermaid
+flowchart TD
+    A["🖥️ AquaOS Main Menu<br/>(main.py)"] --> B["📊 Unix System Monitor"]
+    B --> C["🐍 unix_monitor.py"]
+    C --> D["⚙️ subprocess.run([...])"]
+    D --> E["🐧 Linux Executes Command"]
+    E --> F["📥 Command Output Captured<br/>(stdout / stderr)"]
+    F --> G["📺 Output Displayed in AquaOS"]
+```
+
+### Example Implementation (`unix_monitor.py`)
 
 ```python
 import subprocess
@@ -342,35 +438,43 @@ def run_command(command):
 
 ## 📁 07. Project Structure
 
+## ✨ Key Features
+
+- **Resource & Task Management (`Manager/`)**:
+  - `task_scheduler.py` — Schedules and prioritizes system/rover tasks.
+  - `battery_manager.py` — Monitors power consumption and battery health.
+  - `emergency_handler.py` — Detects critical faults and triggers failsafe protocols.
+  - `mission_log.py` — Records system events and telemetry into `mission.log`.
+- **Hardware & System Control (`System/`)**:
+  - `rover_controller.py` — Controls navigation and movement commands.
+  - `sensor_manager.py` — Reads and processes environmental sensor inputs.
+  - `swarm_manager.py` — Coordinates communication across multiple rover units.
+  - `unix_monitor.py` — Executes native Linux/Unix diagnostics directly from AquaOS.
+
+---
+
 ```text
 AquaOS/
-│
-├── AquaOS/
-│   ├── main.py
+├── Manager/
+│   ├── __init__.py
 │   ├── battery_manager.py
-│   ├── sensor_manager.py
-│   ├── scheduler.py
-│   ├── swarm_manager.py
 │   ├── emergency_handler.py
-│   ├── mission_logger.py
-│   ├── unix_monitor.py
-│   │
-│   └── Image of AquaOS preview/
-│       ├── aquaos-banner.png
-│       ├── main-menu.png
-│       ├── unix-monitor.png
-│       ├── mission-preview.png
-│       └── swarm-preview.png
-│
-├── AquaOS.bat
-├── AquaOS.sh
-├── __init__.py
-├── main.py
-├── mission.log
-│
+│   ├── mission_log.py
+│   └── task_scheduler.py
+├── System/
+│   ├── __init__.py
+│   ├── rover_controller.py
+│   ├── sensor_manager.py
+│   ├── swarm_manager.py
+│   └── unix_monitor.py
+├── AquaOS.bat          # Windows launcher
+├── AquaOS.sh           # Linux/macOS launcher
+├── main.py             # Main entry point
+├── mission.log         # Runtime log file
 └── README.md
 ```
 
+---
 *The inner module filenames and preview filenames above represent the intended project organization; adjust them if your current repository uses different names.*
 
 ### Module Responsibilities
@@ -430,6 +534,293 @@ python3 main.py
 
 ---
 
+# 🚀 Application Interface
+
+When AquaOS starts, it provides an interactive mission control menu.
+<img src="AquaOS/Image of AquaOS preview/MenuFile.png" width="100%" alt="AquaOS Underwater Mission Operating Environment Menu File">
+
+# 🪨 Example: Mineral Exploration
+<img src="AquaOS/Image of AquaOS preview/AquaOS4.png" width="100%" alt="Mineral Exploration">
+```text
+Mission Selected: Mineral Exploration
+
+Mission Task: Scan Mineral Zone
+Priority: 3
+
+Executing Mission...
+
+Mission Executed Successfully!
+
+Battery Consumption: Updated
+Mission Log: Updated
+```
+
+---
+
+# 🏗️ Example: Construction Mission
+
+```text
+Mission Selected: Construction Mission
+
+Mission Task: Pipeline Inspection
+Priority: 5
+
+Executing Mission...
+
+Mission Executed Successfully!
+
+Battery Consumption: Updated
+Mission Log: Updated
+```
+
+---
+
+# 🖥️ Unix System Monitor
+
+The Unix System Monitor provides an interactive interface for executing
+system monitoring commands.
+<img src="AquaOS/Image of AquaOS preview/Unix cmd.png" width="100%" alt="Unix Command">
+
+```text
+========================================
+      AquaOS - Unix System Monitor
+========================================
+
+1. Memory Monitoring
+2. Disk Monitoring
+3. Process Monitoring
+4. Back to Main Menu
+
+Select an option:
+```
+
+### Memory Monitoring
+
+```bash
+free -h
+```
+
+Displays memory usage information from the Linux system.
+
+### Disk Monitoring
+
+```bash
+df -h
+```
+
+Displays filesystem disk usage.
+
+### Process Monitoring
+
+```bash
+ps aux
+```
+
+Displays currently running processes.
+
+---
+
+# 🖼️ Project Visuals
+
+<div align="center">
+
+### 🌊 AquaOS Mission Environment
+
+<img src="AquaOS/Image of AquaOS preview/AquaOS1.png" width="100%" alt="Mineral Exploration">
+
+</div>
+
+---
+
+<div align="center">
+
+### 🖥️ AquaOS Application Preview
+
+<img src="AquaOS/Image of AquaOS preview/MenuFile.png" width="100%" alt="Mineral Exploration">
+
+</div>
+
+---
+
+<div align="center">
+
+### 🏗️ AquaOS System Architecture
+
+| Component | Responsibility |
+|---|---|
+| `main.py` | Main interface and application coordination |
+| `battery_manager.py` | Simulated battery resource management |
+| `sensor_manager.py` | Sensor-related operations |
+| `task_scheduler.py` | Priority-based task scheduling |
+| `swarm_manager.py` | Swarm coordination |
+| `emergency_handler.py` | Emergency handling |
+| `mission_log.py` | Mission activity logging |
+| `unix_monitor.py` | Linux system monitoring |
+
+---
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚓ Underwater Mission Workflow
+
+```mermaid
+flowchart TD
+
+    A["Start AquaOS"] --> B["Main Menu"]
+
+    B --> C["Select Mission"]
+
+    C --> D["Create Mission Task"]
+
+    D --> E["Task Scheduler"]
+
+    E --> F["Execute Mission"]
+
+    F --> G["Update Battery"]
+
+    G --> H["Log Mission Event"]
+
+    H --> I["Return to Main Menu"]
+
+    I --> B
+
+    B --> J["Unix System Monitor"]
+
+    J --> K["Execute Linux Commands"]
+
+    K --> L["Display System Information"]
+
+    L --> I
+
+    B --> M["Exit AquaOS"]
+
+    classDef start fill:#0891b2,color:#ffffff
+    classDef process fill:#164e63,color:#ffffff
+    classDef stop fill:#334155,color:#ffffff
+
+    class A start
+    class B,C,D,E,F,G,H,I,J,K,L process
+    class M stop
+```
+
+---
+
+
+</div>
+
+---
+
+# 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Core application development |
+| Linux | Host operating system |
+| `subprocess` | Unix command execution |
+| `datetime` | Date and time operations |
+| File Handling | Persistent mission logs |
+| Git | Version control |
+| GitHub | Project hosting and documentation |
+
+---
+
+# 🧠 Operating System Concepts
+
+| Concept | Demonstration |
+|---|---|
+| Task Scheduling | Priority-based mission scheduler |
+| Resource Management | Simulated battery management |
+| System Monitoring | Unix command integration |
+| Process Monitoring | `ps` command |
+| Memory Monitoring | `free` command |
+| Disk Monitoring | `df` command |
+| Logging | Persistent mission event records |
+| Modular Programming | Separate Python modules |
+
+---
+
+# 🗺️ Development Roadmap
+
+- [x] Interactive mission control interface
+- [x] Modular Python architecture
+- [x] Mission task scheduling
+- [x] Battery resource simulation
+- [x] Mission logging
+- [x] Unix system monitoring
+- [x] Sensor management module
+- [x] Swarm coordination module
+- [x] Emergency handling module
+- [ ] Advanced mission simulation
+- [ ] Improved sensor data visualization
+- [ ] Advanced scheduling algorithms
+- [ ] Mission performance analytics
+- [ ] GUI monitoring dashboard
+- [ ] Expanded system monitoring
+
+---
+
+# 🔮 Future Development
+
+Potential future improvements for AquaOS include:
+
+- Real-time underwater mission dashboards.
+- Advanced scheduling algorithms.
+- Simulated underwater communication.
+- Mission analytics and performance reports.
+- Improved emergency handling.
+- GUI-based system monitoring.
+- Enhanced Linux resource monitoring.
+- Expanded autonomous mission simulation.
+
+---
+
+# 🎓 Academic Purpose
+
+AquaOS is developed as an educational Operating Systems project.
+
+It demonstrates how operating system concepts can be explored through
+a practical Python-based application that combines simulated mission
+operations, scheduling, resource management, modular architecture and
+real Unix system monitoring.
+
+The project is intended to provide practical experience with Linux,
+Python programming, system-level operations and software design.
+
+---
+
+# 👨‍💻 Developer
+
+<div align="center">
+
+### MrY0957
+
+**Python Developer | Linux Enthusiast | Software Engineering Learner**
+
+Exploring software development, operating systems, automation and
+system-oriented programming through practical projects.
+
+</div>
+
+---
+
+# ⭐ Support
+
+If you find AquaOS interesting or useful for learning operating system
+concepts, consider giving the repository a ⭐.
+
+<div align="center">
+
+## 🌊 AquaOS
+
+### A Smart OS for the Deep
+
+**Explore the Depths. Monitor the System. Execute the Mission.**
+
+</div>
 ## 🕹️ 09. Application Menu
 
 The main control center provides access to the primary mission modules.
