@@ -60,14 +60,14 @@ echo %GRAY%├──────────────────────
 set "pid=101"
 for %%E in (
     "main.py|Kernel"
-    "AquaOS/Manager/battery_manager.py|Manager"
-    "AquaOS/Manager/emergency_handler.py|Manager"
-    "AquaOS/Manager/mission_log.py|Manager"
-    "AquaOS/Manager/task_scheduler.py|Manager"
-    "AquaOS/System/rover_controller.py|System"
-    "AquaOS/System/sensor_manager.py|System"
-    "AquaOS/System/swarm_manager.py|System"
-    "AquaOS/System/unix_monitor.py|System"
+    "Manager/battery_manager.py|Manager"
+    "Manager/emergency_handler.py|Manager"
+    "Manager/mission_log.py|Manager"
+    "Manager/task_scheduler.py|Manager"
+    "System/rover_controller.py|System"
+    "System/sensor_manager.py|System"
+    "System/swarm_manager.py|System"
+    "System/unix_monitor.py|System"
 ) do (
     for /f "tokens=1,2 delims=|" %%A in (%%E) do (
         set "f=%%A"
@@ -95,9 +95,9 @@ for %%E in (
 echo %GRAY%└───────────────────────────────────────────────────────────────────────────────┘%NC%
 
 :: 5. Package & Log Initialization
-if not exist "AquaOS\__init__.py" type nul > "AquaOS\__init__.py"
-if not exist "AquaOS\Manager\__init__.py" type nul > "AquaOS\Manager\__init__.py"
-if not exist "AquaOS\System\__init__.py" type nul > "AquaOS\System\__init__.py"
+if not exist "__init__.py" type nul > "__init__.py"
+if not exist "Manager\__init__.py" type nul > "Manager\__init__.py"
+if not exist "System\__init__.py" type nul > "System\__init__.py"
 if not exist "mission.log" type nul > "mission.log"
 
 if "%PY_VER%"=="Missing" (
