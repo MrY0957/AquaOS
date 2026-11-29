@@ -56,13 +56,14 @@ AquaOS provides an educational environment for understanding how different syste
 
 <!-- Replace these example filenames with the actual image filenames -->
 
-<img src="Image of AquaOS preview/AquaOS_Autonomous Deep-Sea Command Center.png" width="100%" alt="AquaOS Project">
+<img src="Image of AquaOS preview/AquaOS_ Autonomous Deep-Sea Command Center.png" width="100%" alt="AquaOS Project">
 
 **AquaOS — Underwater Mission Control Environment**
 
 </div>
 
 ### 📸 Interface & System Screenshots
+<img src="Image of AquaOS preview/MenuFile.png" width="100%" alt="AquaOS Interface">
 
 <div align="center">
 
@@ -72,14 +73,14 @@ AquaOS provides an educational environment for understanding how different syste
 
 **Main Control Center**
 
-<img src="AquaOS/Image%20of%20AquaOS%20preview/main-menu.png" width="100%" alt="AquaOS Main Menu">
+<img src="Image of AquaOS preview/main menu.png" width="100%" alt="AquaOS Main Menu">
 
 </td>
 <td width="50%" align="center">
 
 **Unix System Monitor**
 
-<img src="AquaOS/Image%20of%20AquaOS%20preview/unix-monitor.png" width="100%" alt="Unix Monitor">
+<img src="Image of AquaOS preview/Unix cmd.png" width="100%" alt="Unix Monitor">
 
 </td>
 </tr>
@@ -89,14 +90,14 @@ AquaOS provides an educational environment for understanding how different syste
 
 **Underwater Mission**
 
-<img src="AquaOS/Image%20of%20AquaOS%20preview/mission-preview.png" width="100%" alt="Mission Preview">
+<img src="Image of AquaOS preview/AquaOS2.png" width="100%" alt="Underwater Mission">
 
 </td>
 <td width="50%" align="center">
 
 **HydroSwarm Coordination**
 
-<img src="AquaOS/Image%20of%20AquaOS%20preview/swarm-preview.png" width="100%" alt="Swarm Coordination">
+<img src="Image of AquaOS preview/AquaOS10.png" width="100%" alt="Swarm Coordinator">
 
 </td>
 </tr>
