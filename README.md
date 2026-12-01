@@ -125,18 +125,16 @@ AquaOS/
 The primary objectives of **AquaOS** and their corresponding modules across `Manager/` and `System/` are:
 
 | No. | Objective | Module / File | Responsibility |
-|:---:|---|---|---|
-| **00** | **System Control** | `main.py` | Drives the main application loop and interactive CLI menu |
-| **01** | **Task Scheduling** | `Manager/task_scheduler.py` | Queues and executes underwater missions based on priority order |
-| **02** | **Resource Management** | `Manager/battery_manager.py` | Simulates battery consumption, tracking, and recharge cycles |
-| **03** | **Rover & Mission Execution** | `System/rover_controller.py` | Controls navigation, movement, and AquaMine/OceanBuild execution |
-| **04** | **Sensor Monitoring** | `System/sensor_manager.py` | Simulates sonar, pressure, temperature, and mineral-density readings |
-| **05** | **Swarm Coordination** | `System/swarm_manager.py` | Allocates tasks and coordinates operations among multiple ROVs |
-| **06** | **Emergency Handling** | `Manager/emergency_handler.py` | Triggers battery and pressure emergency alerts based on safety rules |
-| **07** | **Mission Logging** | `Manager/mission_log.py`<br>`mission.log` | Stores timestamped mission events and persistent records |
-| **08** | **Unix Monitoring** | `System/unix_monitor.py` | Executes real Linux/Unix commands to inspect host system health |
-
----
+|---|---|---|---|
+| 0  | **System Control** | `main.py` | Drives the main application loop and interactive CLI menu |
+| 01 | **Task Scheduling** | `Manager/task_scheduler.py` | Queues and executes underwater missions based on priority order |
+| 02 | **Resource Management** | `Manager/battery_manager.py` | Simulates battery consumption, tracking, and recharge cycles |
+| 03 | **Rover & Mission Execution** | `System/rover_controller.py` | Controls navigation, movement, and AquaMine/OceanBuild execution |
+| 04 | **Sensor Monitoring** | `System/sensor_manager.py` | Simulates sonar, pressure, temperature, and mineral-density readings |
+| 05 | **Swarm Coordination** | `System/swarm_manager.py` | Allocates tasks and coordinates operations among multiple ROVs |
+| 06 | **Emergency Handling** | `Manager/emergency_handler.py` | Triggers battery and pressure emergency alerts based on safety rules |
+| 07 | **Mission Logging** | `Manager/mission_log.py`<br>`mission.log` | Stores timestamped mission events and persistent records |
+| 08 | **Unix Monitoring** | `System/unix_monitor.py` | Executes real Linux/Unix commands to inspect host system health |
 
 Key Features
 
@@ -150,11 +148,7 @@ Key Features
   - `sensor_manager.py` — Reads and processes environmental sensor inputs.
   - `swarm_manager.py` — Coordinates communication across multiple rover units.
   - `unix_monitor.py` — Executes native Linux/Unix diagnostics directly from AquaOS.
----
 *The inner module filenames and preview filenames above represent the intended project organization; adjust them if your current repository uses different names.*
-
----
-
 
 ### 04. Core Features
 <table width="100%">
@@ -176,13 +170,12 @@ Key Features
       </ul>
     </td>
   </tr>
-
   <!-- 2. OceanBuild -->
   <tr>
     <td width="40%" align="center" valign="middle">
       <img src="Image of AquaOS preview/Ocean Build.jpg" alt="OceanBuild Simulation" width="100%"/>
     </td>
-    <td width="60%" valign="top">
+    <td width="50%" valign="top">
       <h3>🏗️ OceanBuild — Underwater Construction</h3>
       <p>Simulates underwater construction and maintenance operations.</p>
       <p><b>Priority-based task order:</b></p>
@@ -262,7 +255,6 @@ Key Features
       </ul>
     </td>
   </tr>
-
   <!-- 4. Battery Management -->
   <tr>
     <td width="40%" align="center" valign="middle">
@@ -278,7 +270,6 @@ Key Features
       </ul>
     </td>
   </tr>
-
   <!-- 5. Emergency Handling -->
   <tr>
     <td width="40%" align="center" valign="middle">
@@ -314,7 +305,6 @@ ASCEND IMMEDIATELY!</code></pre>
       <p><i>These thresholds are educational simulation rules, not real underwater safety limits.</i></p>
     </td>
   </tr>
-
   <!-- 6. Unix System Monitor (Full Width inside Main Table) -->
   <tr>
     <td colspan="2" valign="top">
@@ -376,7 +366,6 @@ ASCEND IMMEDIATELY!</code></pre>
   </tr>
 </table>
 
----
 ### 🏗️ 05. System Architecture
 
 AquaOS uses a modular architecture where each component is responsible for a specific operation.
@@ -553,8 +542,6 @@ git clone https://github.com && cd AquaOS && AquaOS.bat
 
 > **💡 Tip (Windows):** While AquaOS is designed for Linux, you can still run the simulated missions on Windows by double-clicking **`AquaOS.bat`** inside the `AquaOS` folder *(Note: Native Unix monitoring features require Linux or WSL)*.
 
----
-
 ###### Technologies Used: **`🐍 Python 3.x`** &nbsp; **`🐧 Linux / Unix`** &nbsp; **`⚙️ subprocess`** &nbsp; **`🕒 datetime`** &nbsp; **`📄 File I/O (mission.log)`** &nbsp; **`🌿 Git`** &nbsp; **`🐙 GitHub`**
 
 
@@ -580,15 +567,14 @@ git clone https://github.com && cd AquaOS && AquaOS.bat
 **AquaOS** is developed as an educational **Operating Systems** project.
 
 It demonstrates core OS concepts—such as **task scheduling**, **resource management**, **logging**, and **system command execution**—through a practical Python application on Linux.
+
+---
 ---
 
-### 👨‍💻 Author & Repository
-
 <div align="center">
-
-Developed by 
+  
+#### 👨‍💻 Author & Repository
 ## YA
-
 **AquaOS — Adaptive Underwater Mission Operating Environment System**
 
 An educational project exploring the connection between Python software systems and Linux operating system concepts.
