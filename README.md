@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # 🌊 AquaOS
@@ -124,109 +123,230 @@ The primary objectives of AquaOS are:
 ---
 
 ## ⚙️ 04. Core Features
+<table width="100%">
+  <!-- 1. AquaMine -->
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://placehold.co" alt="AquaMine Simulation" width="100%"/>
+    </td>
+    <td width="60%" valign="top">
+      <h3>🌊 AquaMine — Mineral Exploration</h3>
+      <p>Simulates underwater mineral exploration operations.</p>
+      <p><b>Features:</b></p>
+      <ul>
+        <li>Sonar scanning simulation</li>
+        <li>Pressure and temperature monitoring</li>
+        <li>Mineral-density detection</li>
+        <li>Battery consumption tracking</li>
+        <li>Mission completion logging</li>
+      </ul>
+    </td>
+  </tr>
 
-### 🌊 AquaMine — Mineral Exploration
+  <!-- 2. OceanBuild -->
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://placehold.co" alt="OceanBuild Simulation" width="100%"/>
+    </td>
+    <td width="60%" valign="top">
+      <h3>🏗️ OceanBuild — Underwater Construction</h3>
+      <p>Simulates underwater construction and maintenance operations.</p>
+      <p><b>Priority-based task order:</b></p>
+      <table width="100%">
+        <thead>
+          <tr>
+            <th align="center">Priority</th>
+            <th>Mission</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td align="center">4</td>
+            <td>Emergency Repair</td>
+          </tr>
+          <tr>
+            <td align="center">3</td>
+            <td>Inspection</td>
+          </tr>
+          <tr>
+            <td align="center">2</td>
+            <td>Construction</td>
+          </tr>
+          <tr>
+            <td align="center">1</td>
+            <td>Painting</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><b>Features:</b></p>
+      <ul>
+        <li>Pipeline inspection simulation</li>
+        <li>Construction task management</li>
+        <li>Emergency-first task scheduling</li>
+        <li>Maintenance task queue</li>
+      </ul>
+    </td>
+  </tr>
 
-Simulates underwater mineral exploration operations.
+  <!-- 3. HydroSwarm -->
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://placehold.co" alt="HydroSwarm ROV" width="100%"/>
+    </td>
+    <td width="60%" valign="top">
+      <h3>🤖 HydroSwarm — ROV Coordination</h3>
+      <p>Coordinates multiple remotely operated vehicles through simulated task allocation.</p>
+      <table width="100%">
+        <thead>
+          <tr>
+            <th>ROV</th>
+            <th>Assigned Mission</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ROV-1</td>
+            <td>Underwater Mapping</td>
+          </tr>
+          <tr>
+            <td>ROV-2</td>
+            <td>Pipeline Inspection</td>
+          </tr>
+          <tr>
+            <td>ROV-3</td>
+            <td>Sample Collection</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><b>Features:</b></p>
+      <ul>
+        <li>Robot registration</li>
+        <li>Task allocation</li>
+        <li>ROV status monitoring</li>
+        <li>Simulated swarm activity</li>
+        <li>Mission activity logging</li>
+      </ul>
+    </td>
+  </tr>
 
-**Features:**
-- Sonar scanning simulation
-- Pressure and temperature monitoring
-- Mineral-density detection
-- Battery consumption tracking
-- Mission completion logging
+  <!-- 4. Battery Management -->
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://placehold.co" alt="Battery Management" width="100%"/>
+    </td>
+    <td width="60%" valign="top">
+      <h3>🔋 Battery Management</h3>
+      <ul>
+        <li>Battery level initialization</li>
+        <li>Mission-based battery consumption</li>
+        <li>Battery recharge simulation</li>
+        <li>Insufficient battery detection</li>
+      </ul>
+    </td>
+  </tr>
 
-### 🏗️ OceanBuild — Underwater Construction
-
-Simulates underwater construction and maintenance operations.
-
-**Priority-based task order:**
-
-| Priority | Mission |
-|:---:|---|
-| 4 | Emergency Repair |
-| 3 | Inspection |
-| 2 | Construction |
-| 1 | Painting |
-
-**Features:**
-- Pipeline inspection simulation
-- Construction task management
-- Emergency-first task scheduling
-- Maintenance task queue
-
-### 🤖 HydroSwarm — ROV Coordination
-
-Coordinates multiple remotely operated vehicles through simulated task allocation.
-
-| ROV | Assigned Mission |
-|---|---|
-| ROV-1 | Underwater Mapping |
-| ROV-2 | Pipeline Inspection |
-| ROV-3 | Sample Collection |
-
-**Features:**
-- Robot registration
-- Task allocation
-- ROV status monitoring
-- Simulated swarm activity
-- Mission activity logging
-
-### 🔋 Battery Management
-
-- Battery level initialization
-- Mission-based battery consumption
-- Battery recharge simulation
-- Insufficient battery detection
-
-### 🚨 Emergency Handling
-
-AquaOS uses predefined simulation rules to detect critical conditions.
-
-| Condition | Simulated Response |
-|---|---|
-| Battery below 20% | Low Battery Alert |
-| Pressure above 120 | Critical Pressure Alert |
-
-**Example alerts:**
-
-```text
-!!! LOW BATTERY ALERT !!!
+  <!-- 5. Emergency Handling -->
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://placehold.co" alt="Emergency Handling" width="100%"/>
+    </td>
+    <td width="60%" valign="top">
+      <h3>🚨 Emergency Handling</h3>
+      <p>AquaOS uses predefined simulation rules to detect critical conditions.</p>
+      <table width="100%">
+        <thead>
+          <tr>
+            <th>Condition</th>
+            <th>Simulated Response</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Battery below 20%</td>
+            <td>Low Battery Alert</td>
+          </tr>
+          <tr>
+            <td>Pressure above 120</td>
+            <td>Critical Pressure Alert</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><b>Example alerts:</b></p>
+      <pre><code>!!! LOW BATTERY ALERT !!!
 RETURN TO BASE!
 
 !!! CRITICAL PRESSURE !!!
-ASCEND IMMEDIATELY!
-```
+ASCEND IMMEDIATELY!</code></pre>
+      <p><i>These thresholds are educational simulation rules, not real underwater safety limits.</i></p>
+    </td>
+  </tr>
 
-*These thresholds are educational simulation rules, not real underwater safety limits.*
-
-### 🖥️ Unix System Monitor
-
-AquaOS integrates real Unix commands to monitor the host Linux system.
-One of the key features of AquaOS is its ability to execute actual Linux/Unix commands through Python's `subprocess` module.
-
-| Command | Purpose |
-|---|---|
-| `free -h` | Display RAM usage |
-| `df -h` | Display disk usage |
-| `ps aux` | Display running processes |
-| `uptime` | Display system uptime |
-| `tail -n 10 mission.log` | Display recent mission logs |
-| `grep -i KEYWORD mission.log` | Search mission events |
-| `date` | Display system date and time |
-| `uname -a` | Display Linux system information |
-| `whoami` | Display current username |
-
-> Unix monitoring commands operate on the actual Linux host system.
-> Mission operations are simulated within the AquaOS application.
----
+  <!-- 6. Unix System Monitor (Full Width inside Main Table) -->
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🖥️ Unix System Monitor</h3>
+      <p align="center">
+        <img src="https://placehold.co" alt="Unix System Monitor" width="100%"/>
+      </p>
+      <p>AquaOS integrates real Unix commands to monitor the host Linux system. One of the key features of AquaOS is its ability to execute actual Linux/Unix commands through Python's <code>subprocess</code> module.</p>
+      <table width="100%">
+        <thead>
+          <tr>
+            <th>Command</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>free -h</code></td>
+            <td>Display RAM usage</td>
+          </tr>
+          <tr>
+            <td><code>df -h</code></td>
+            <td>Display disk usage</td>
+          </tr>
+          <tr>
+            <td><code>ps aux</code></td>
+            <td>Display running processes</td>
+          </tr>
+          <tr>
+            <td><code>uptime</code></td>
+            <td>Display system uptime</td>
+          </tr>
+          <tr>
+            <td><code>tail -n 10 mission.log</code></td>
+            <td>Display recent mission logs</td>
+          </tr>
+          <tr>
+            <td><code>grep -i KEYWORD mission.log</code></td>
+            <td>Search mission events</td>
+          </tr>
+          <tr>
+            <td><code>date</code></td>
+            <td>Display system date and time</td>
+          </tr>
+          <tr>
+            <td><code>uname -a</code></td>
+            <td>Display Linux system information</td>
+          </tr>
+          <tr>
+            <td><code>whoami</code></td>
+            <td>Display current username</td>
+          </tr>
+        </tbody>
+      </table>
+      <blockquote>
+        <p>Unix monitoring commands operate on the actual Linux host system.<br/>
+        Mission operations are simulated within the AquaOS application.</p>
+      </blockquote>
+    </td>
+  </tr>
+</table>
 
 ---
 # 🏗️ System Architecture
 
-AquaOS uses a modular architecture where each component is responsible
-for a specific operation.
-
+AquaOS uses a modular architecture where each component is responsible for a specific operation.
 ```mermaid
 flowchart TD
 
@@ -265,8 +385,7 @@ flowchart TD
     class K,L,M,N,O,P system
 ```
 
-## 🔍 Architecture Overview
-
+🔍 Architecture Overview
 | Component | Responsibility |
 |---|---|
 | `main.py` | Main interface and application coordination |
@@ -277,9 +396,7 @@ flowchart TD
 | `emergency_handler.py` | Emergency handling |
 | `mission_log.py` | Mission activity logging |
 | `unix_monitor.py` | Linux system monitoring |
-
 ---
-## 🏗️ 05. System Architecture
 
 AquaOS follows a modular four-layer architecture.
 ```mermaid
@@ -311,18 +428,15 @@ flowchart TD
     %% Kernel Execution Layer
     H2 --> I["subprocess.run([...])"]
     I --> J["Linux / Unix OS Kernel"]
-
 ```
 
-### Architecture Layers
-
+Architecture Layers
 | Layer | Component | Responsibility |
 |---|---|---|
 | Layer 1 | User Interface | Main menu and user interaction |
 | Layer 2 | Mission Management | Exploration, construction, swarm coordination and scheduling |
 | Layer 3 | System & Resource Management | Battery, sensors, emergency handling and logging |
 | Layer 4 | Host Operating System | Real Linux/Unix command execution |
-
 ---
 
 ## 🔄 06. How Unix System Monitoring Works
