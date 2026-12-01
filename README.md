@@ -467,7 +467,7 @@ Architecture Layers
 
 AquaOS connects Python with the host operating system through the `subprocess` module.
 
-Mission Workflow
+**Mission Workflow**
 
 ```mermaid
 flowchart TD
@@ -495,7 +495,7 @@ flowchart TD
     class B,C,D,E,F,G,H,I,J,K,L process
     class M stop
 ```
-Unix System Monitor Architecture
+**Unix System Monitor Architecture**
 
 AquaOS integrates with the host Unix/Linux kernel using Python's `subprocess` module to execute diagnostic commands safely and capture output in real time:
 
@@ -509,8 +509,7 @@ flowchart TD
     F --> G["📺 Output Displayed in AquaOS"]
 ```
 
-#### Security Considerations
-
+Security Considerations
 - Uses predefined command argument lists.
 - Avoids `shell=True`.
 - Does not accept arbitrary shell commands.
@@ -518,7 +517,7 @@ flowchart TD
 
 ---
 
-### 07. Installation & Setup
+## 07. Installation & Setup
 
 ### Requirements
 
