@@ -52,7 +52,8 @@ AquaOS provides an educational environment for understanding how different syste
 <div align="center">
 <!-- Replace these example filenames with the actual image filenames -->
 <img src="Image of AquaOS preview/AquaOS_ Autonomous Deep-Sea Command Center.png" width="100%" alt="AquaOS Project">
-  AquaOS — Adaptive Underwater Mission Operating Environment System
+  
+  **AquaOS — Adaptive Underwater Mission Operating Environment System**
 </div>
 
 #### Interface & System Screenshots
@@ -61,6 +62,7 @@ AquaOS provides an educational environment for understanding how different syste
 <table>
 <tr>
 <td width="50%" align="center">
+
 **Main Control Center**
 
 <img src="Image of AquaOS preview/main menu.png" width="100%" alt="AquaOS Main Menu">
