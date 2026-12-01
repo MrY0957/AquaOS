@@ -571,23 +571,7 @@ git clone https://github.com && cd AquaOS && AquaOS.bat
 
 ---
 
-# 🧠 Operating System Concepts
-
-| Concept | Demonstration |
-|---|---|
-| Task Scheduling | Priority-based mission scheduler |
-| Resource Management | Simulated battery management |
-| System Monitoring | Unix command integration |
-| Process Monitoring | `ps` command |
-| Memory Monitoring | `free` command |
-| Disk Monitoring | `df` command |
-| Logging | Persistent mission event records |
-| Modular Programming | Separate Python modules |
-
----
-
 # 🗺️ Development Roadmap
-
 - [x] Interactive mission control interface
 - [x] Modular Python architecture
 - [x] Mission task scheduling
@@ -621,7 +605,7 @@ Potential future improvements for AquaOS include:
 
 ---
 
-# 🎓 Academic Purpose
+🎓 Academic Purpose
 
 AquaOS is developed as an educational Operating Systems project.
 
@@ -635,163 +619,12 @@ Python programming, system-level operations and software design.
 
 ---
 
-# 👨‍💻 Developer
+## 👨‍💻 Author & Repository
 
 <div align="center">
 
-### MrY0957
-
-**Python Developer | Linux Enthusiast | Software Engineering Learner**
-
-Exploring software development, operating systems, automation and
-system-oriented programming through practical projects.
-
-</div>
-
----
-
-# ⭐ Support
-
-If you find AquaOS interesting or useful for learning operating system
-concepts, consider giving the repository a ⭐.
-
-<div align="center">
-
-## 🌊 AquaOS
-
-### A Smart OS for the Deep
-
-**Explore the Depths. Monitor the System. Execute the Mission.**
-
-</div>
-## 🕹️ 09. Application Menu
-
-The main control center provides access to the primary mission modules.
-
-```text
-================================
-             AQUAOS
-================================
-
-1. AquaMine
-2. OceanBuild
-3. HydroSwarm
-4. Sensor Monitor
-5. Battery Status
-6. Unix System Monitor
-7. System Status
-8. Exit
-
-Select Mission:
-```
-
-### Unix Monitor Menu
-
-```text
-===== AQUAOS UNIX MONITOR =====
-
-1. Memory
-2. Disk
-3. Processes
-4. Uptime
-5. Recent Mission Logs
-6. Search Mission Logs
-7. Back
-
-Select Option:
-```
-
----
-
-## 🧪 10. Testing & Validation
-
-The following test cases can be used to validate AquaOS functionality.
-
-| Test Case | Input / Action | Expected Result |
-|---|---|---|
-| Task Priority | Add priorities 3 and 5 | Priority 5 executes first |
-| Low Battery | Battery = 15% | Return-to-base alert |
-| High Pressure | Pressure = 125 | Ascend alert |
-| Swarm Allocation | Start HydroSwarm | Three ROV tasks assigned |
-| Unix Memory | Select Memory | Executes `free -h` |
-| Mission Logging | Complete a mission | Timestamp saved to log |
-
-### Additional Validation
-
-- Battery must remain between 0% and 100%.
-- Empty task queues should not crash the application.
-- Missing commands should display helpful errors.
-- Mission logs should persist after restarting the application.
-- Repeated menu selections should be checked for unintended duplicate tasks.
-
----
-
-## 🗓️ 11. Development Roadmap
-
-| Week | Development Focus | Expected Outcome |
-|:---:|---|---|
-| 01 | Python OOP and project structure | Main menu |
-| 02 | Battery, sensors and emergency handler | Resource management |
-| 03 | Scheduler and mission modules | Priority-based missions |
-| 04 | HydroSwarm coordination | Multi-ROV simulation |
-| 05 | Linux command integration | Unix system monitor |
-| 06 | Logging, integration and documentation | Completed project |
-
----
-
-## 🚀 12. Demo Workflow
-
-A typical AquaOS demonstration can follow this sequence:
-
-1. Initialize the AquaOS environment.
-2. Inspect host RAM, disk and system uptime.
-3. Monitor active Linux processes.
-4. Start an AquaMine exploration mission.
-5. Execute an OceanBuild task through priority scheduling.
-6. Assign missions to three ROVs using HydroSwarm.
-7. Trigger simulated emergency conditions.
-8. Save and inspect mission history.
-
----
-
-## 🔮 13. Future Improvements
-
-Potential future development ideas include:
-
-- Interactive terminal dashboard
-- Graphical User Interface (GUI)
-- More advanced priority scheduling algorithms
-- Dynamic sensor simulation
-- Improved battery and resource allocation
-- ROV failure and recovery simulation
-- Mission history visualization
-- More detailed system performance monitoring
-- Unit testing and automated integration testing
-
----
-
-## 📚 14. Learning Outcomes
-
-Through AquaOS, the project demonstrates practical applications of:
-
-- Python Object-Oriented Programming
-- Modular Software Design
-- Operating System Fundamentals
-- Priority-Based Scheduling
-- Resource Management
-- Process Management
-- Linux/Unix Command Execution
-- Python `subprocess` Module
-- Exception Handling
-- File Handling and Persistent Logging
-
----
-
-## 👨‍💻 15. Author & Repository
-
-<div align="center">
-
-### Developed by MrY0957
+Developed by 
+### YA
 
 **AquaOS — Adaptive Underwater Mission Operating Environment System**
 
@@ -811,5 +644,6 @@ An educational project exploring the connection between Python software systems 
 *Explore Deep. Think Modular. Build Smarter.*
 
 🌊 **AQUAOS** 🌊
-
 </div>
+
+<!-- Symbol of YA -->
