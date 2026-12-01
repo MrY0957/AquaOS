@@ -202,6 +202,7 @@ ASCEND IMMEDIATELY!
 
 ### 🖥️ Unix System Monitor
 
+AquaOS integrates real Unix commands to monitor the host Linux system.
 One of the key features of AquaOS is its ability to execute actual Linux/Unix commands through Python's `subprocess` module.
 
 | Command | Purpose |
@@ -215,23 +216,10 @@ One of the key features of AquaOS is its ability to execute actual Linux/Unix co
 | `date` | Display system date and time |
 | `uname -a` | Display Linux system information |
 | `whoami` | Display current username |
-# 8. 🖥️ Unix System Monitor
-
-AquaOS integrates real Unix commands to monitor the host Linux system.
-
-| Command | Function |
-|---|---|
-| `free -h` | Display memory usage |
-| `df -h` | Display disk usage |
-| `ps aux` | Display running processes |
-| `uptime` | Display system uptime |
-| `tail` | Display recent log entries |
 
 > Unix monitoring commands operate on the actual Linux host system.
 > Mission operations are simulated within the AquaOS application.
-
 ---
-
 
 ---
 # 🏗️ System Architecture
@@ -294,6 +282,7 @@ flowchart TD
 ## 🏗️ 05. System Architecture
 
 AquaOS follows a modular four-layer architecture.
+```mermaid
 flowchart TD
     %% Top Node
     A["🌊 AQUAOS<br/>Underwater Mission Control Center"]
