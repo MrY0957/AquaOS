@@ -27,7 +27,7 @@ that demonstrates core Operating System concepts through modular mission managem
 
 </div>
 
-## 🌌 01. Project Overview
+## 01. Abstraction
 
 **AquaOS (Adaptive Underwater Mission Operating Environment System)** is a lightweight, modular Python-based operating environment designed to simulate underwater exploration and operational missions.
 
@@ -48,13 +48,14 @@ AquaOS provides an educational environment for understanding how different syste
 > **Project Scope:** AquaOS is not a replacement for Linux and does not directly control real submarine hardware. Underwater sensors, battery levels, ROV activities, and missions are simulated. Unix monitoring commands inspect the actual host computer.
 
 ---
+### 02. Project Overview
 <div align="center">
 <!-- Replace these example filenames with the actual image filenames -->
 <img src="Image of AquaOS preview/AquaOS_ Autonomous Deep-Sea Command Center.png" width="100%" alt="AquaOS Project">
-**AquaOS — Underwater Mission Control Environment**
+  AquaOS — Adaptive Underwater Mission Operating Environment System
 </div>
 
-### 📸 Interface & System Screenshots
+#### Interface & System Screenshots
 <img src="Image of AquaOS preview/MenuFile.png" width="100%" alt="AquaOS Interface">
 <div align="center">
 <table>
@@ -69,7 +70,7 @@ AquaOS provides an educational environment for understanding how different syste
 
 **Unix System Monitor**
 
-<img src="Image of AquaOS preview/Unix cmd.png" width="100%" alt="Unix Monitor">
+<img src="Image of AquaOS preview/unix cmd.jpg" width="100%" alt="Unix Monitor">
 
 </td>
 </tr>
@@ -96,7 +97,7 @@ AquaOS provides an educational environment for understanding how different syste
 
 ---
 
-## 📂 03. Project Structure
+### 03. Project Structure
 
 ```text
 AquaOS/
@@ -119,9 +120,7 @@ AquaOS/
 └── README.md
 ```
 
----
-
-## 🎯 04. Core Objectives & System Modules
+#### Core Objectives & System Modules
 
 The primary objectives of **AquaOS** and their corresponding modules across `Manager/` and `System/` are:
 
@@ -139,7 +138,7 @@ The primary objectives of **AquaOS** and their corresponding modules across `Man
 
 ---
 
-## ✨ Key Features
+Key Features
 
 - **Resource & Task Management (`Manager/`)**:
   - `task_scheduler.py` — Schedules and prioritizes system/rover tasks.
@@ -157,12 +156,12 @@ The primary objectives of **AquaOS** and their corresponding modules across `Man
 ---
 
 
-## ⚙️ 04. Core Features
+### 04. Core Features
 <table width="100%">
   <!-- 1. AquaMine -->
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="https://placehold.co" alt="AquaMine Simulation" width="100%"/>
+      <img src="Image of AquaOS preview/aquamine.jpg" alt="AquaMine Simulation" width="100%"/>
     </td>
     <td width="60%" valign="top">
       <h3>🌊 AquaMine — Mineral Exploration</h3>
@@ -181,7 +180,7 @@ The primary objectives of **AquaOS** and their corresponding modules across `Man
   <!-- 2. OceanBuild -->
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="https://placehold.co" alt="OceanBuild Simulation" width="100%"/>
+      <img src="Image of AquaOS preview/Ocean Build.jpg" alt="OceanBuild Simulation" width="100%"/>
     </td>
     <td width="60%" valign="top">
       <h3>🏗️ OceanBuild — Underwater Construction</h3>
@@ -226,7 +225,7 @@ The primary objectives of **AquaOS** and their corresponding modules across `Man
   <!-- 3. HydroSwarm -->
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="https://placehold.co" alt="HydroSwarm ROV" width="100%"/>
+      <img src="Image of AquaOS preview/hydroswarm.jpg" alt="HydroSwarm ROV" width="100%"/>
     </td>
     <td width="60%" valign="top">
       <h3>🤖 HydroSwarm — ROV Coordination</h3>
@@ -267,7 +266,7 @@ The primary objectives of **AquaOS** and their corresponding modules across `Man
   <!-- 4. Battery Management -->
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="https://placehold.co" alt="Battery Management" width="100%"/>
+      <img src="Image of AquaOS preview/battery manage.jpg" alt="Battery Management" width="100%"/>
     </td>
     <td width="60%" valign="top">
       <h3>🔋 Battery Management</h3>
@@ -283,7 +282,7 @@ The primary objectives of **AquaOS** and their corresponding modules across `Man
   <!-- 5. Emergency Handling -->
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="https://placehold.co" alt="Emergency Handling" width="100%"/>
+      <img src="Image of AquaOS preview/emergency Handling.jpg" alt="Emergency Handling" width="100%"/>
     </td>
     <td width="60%" valign="top">
       <h3>🚨 Emergency Handling</h3>
@@ -321,7 +320,7 @@ ASCEND IMMEDIATELY!</code></pre>
     <td colspan="2" valign="top">
       <h3>🖥️ Unix System Monitor</h3>
       <p align="center">
-        <img src="https://placehold.co" alt="Unix System Monitor" width="100%"/>
+        <img src="Image of AquaOS preview/Unix cmd.png" alt="Unix System Monitor" width="100%"/>
       </p>
       <p>AquaOS integrates real Unix commands to monitor the host Linux system. One of the key features of AquaOS is its ability to execute actual Linux/Unix commands through Python's <code>subprocess</code> module.</p>
       <table width="100%">
@@ -371,21 +370,20 @@ ASCEND IMMEDIATELY!</code></pre>
         </tbody>
       </table>
       <blockquote>
-        <p>Unix monitoring commands operate on the actual Linux host system.<br/>
-        Mission operations are simulated within the AquaOS application.</p>
+        <p>Unix monitoring commands operate on the actual Linux host system. Mission operations are simulated within the AquaOS application.</p>
       </blockquote>
     </td>
   </tr>
 </table>
 
 ---
-# 🏗️ System Architecture
+### 🏗️ 05. System Architecture
 
 AquaOS uses a modular architecture where each component is responsible for a specific operation.
 ```mermaid
 flowchart TD
 
-    A["🌊 AquaOS Main Interface"]
+    A[" AquaOS Main Interface"]
 
     A --> B["Mission Management"]
     A --> C["Sensor Manager"]
@@ -474,11 +472,11 @@ Architecture Layers
 | Layer 4 | Host Operating System | Real Linux/Unix command execution |
 ---
 
-## 🔄 06. How Unix System Monitoring Works
+#### 06. How Unix System Monitoring Works
 
 AquaOS connects Python with the host operating system through the `subprocess` module.
 
-🔄 Mission Workflow
+Mission Workflow
 
 ```mermaid
 flowchart TD
@@ -506,7 +504,7 @@ flowchart TD
     class B,C,D,E,F,G,H,I,J,K,L process
     class M stop
 ```
-🖥️ Unix System Monitor Architecture
+Unix System Monitor Architecture
 
 AquaOS integrates with the host Unix/Linux kernel using Python's `subprocess` module to execute diagnostic commands safely and capture output in real time:
 
@@ -520,7 +518,7 @@ flowchart TD
     F --> G["📺 Output Displayed in AquaOS"]
 ```
 
-### Security Considerations
+#### Security Considerations
 
 - Uses predefined command argument lists.
 - Avoids `shell=True`.
@@ -529,7 +527,7 @@ flowchart TD
 
 ---
 
-## 💻 08. Installation & Setup
+### 07. Installation & Setup
 
 ### Requirements
 
@@ -538,14 +536,14 @@ flowchart TD
 - Terminal access
 - No external Python packages required for the described implementation
 
-## 🚀 How to Clone & Run
+### 🚀 How to Clone & Run
 
-### 🐧 Linux / macOS
+#### 🐧 Linux / macOS
 ```bash
 git clone https://github.com && cd AquaOS && bash AquaOS.sh
 ```
 
-### 🪟 Windows (CMD / PowerShell)
+#### 🪟 Windows (CMD / PowerShell)
 ```cmd
 git clone https://github.com && cd AquaOS && AquaOS.bat
 ```
@@ -557,74 +555,39 @@ git clone https://github.com && cd AquaOS && AquaOS.bat
 
 ---
 
-# 🛠️ Technologies Used
+###### Technologies Used: **`🐍 Python 3.x`** &nbsp; **`🐧 Linux / Unix`** &nbsp; **`⚙️ subprocess`** &nbsp; **`🕒 datetime`** &nbsp; **`📄 File I/O (mission.log)`** &nbsp; **`🌿 Git`** &nbsp; **`🐙 GitHub`**
 
-| Technology | Purpose |
-|---|---|
-| Python | Core application development |
-| Linux | Host operating system |
-| `subprocess` | Unix command execution |
-| `datetime` | Date and time operations |
-| File Handling | Persistent mission logs |
-| Git | Version control |
-| GitHub | Project hosting and documentation |
 
----
+###### Development Roadmap
 
-# 🗺️ Development Roadmap
-- [x] Interactive mission control interface
-- [x] Modular Python architecture
-- [x] Mission task scheduling
-- [x] Battery resource simulation
-- [x] Mission logging
-- [x] Unix system monitoring
-- [x] Sensor management module
-- [x] Swarm coordination module
-- [x] Emergency handling module
-- [ ] Advanced mission simulation
-- [ ] Improved sensor data visualization
-- [ ] Advanced scheduling algorithms
-- [ ] Mission performance analytics
-- [ ] GUI monitoring dashboard
-- [ ] Expanded system monitoring
+##### ✅ Completed
+- [x] Interactive CLI mission control menu
+- [x] Modular architecture (`Manager/` & `System/`)
+- [x] Priority-based task scheduling
+- [x] Battery resource and recharge simulation
+- [x] Sensor, Swarm, and Emergency handling modules
+- [x] Timestamped mission logging (`mission.log`)
+- [x] Real Linux system monitoring (`unix_monitor.py`)
 
----
-
-# 🔮 Future Development
-
-Potential future improvements for AquaOS include:
-
-- Real-time underwater mission dashboards.
-- Advanced scheduling algorithms.
-- Simulated underwater communication.
-- Mission analytics and performance reports.
-- Improved emergency handling.
-- GUI-based system monitoring.
-- Enhanced Linux resource monitoring.
-- Expanded autonomous mission simulation.
-
----
+##### Future Improvements
+- [ ] Graphical dashboard (GUI) instead of text-only CLI
+- [ ] Advanced scheduling algorithms (e.g., Round Robin, SJF)
+- [ ] Live sensor charts and mission performance reports
+- [ ] Simulated communication between multiple ROVs
+- [ ] More detailed Linux hardware monitoring
 
 🎓 Academic Purpose
+**AquaOS** is developed as an educational **Operating Systems** project.
 
-AquaOS is developed as an educational Operating Systems project.
-
-It demonstrates how operating system concepts can be explored through
-a practical Python-based application that combines simulated mission
-operations, scheduling, resource management, modular architecture and
-real Unix system monitoring.
-
-The project is intended to provide practical experience with Linux,
-Python programming, system-level operations and software design.
-
+It demonstrates core OS concepts—such as **task scheduling**, **resource management**, **logging**, and **system command execution**—through a practical Python application on Linux.
 ---
 
-## 👨‍💻 Author & Repository
+### 👨‍💻 Author & Repository
 
 <div align="center">
 
 Developed by 
-### YA
+## YA
 
 **AquaOS — Adaptive Underwater Mission Operating Environment System**
 
