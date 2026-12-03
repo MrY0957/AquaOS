@@ -170,8 +170,8 @@ def unix_monitor(rover=None):
             if not os.path.exists(LOG_FILE):
                 print(f"{RED}[Error] '{LOG_FILE}' does not exist yet!{NC}")
             else:
-                lines = input(f"{YELLOW}Number of recent lines (default 10): {NC}").strip()
-                count = int(lines) if lines.isdigit() else 10
+                lines = input(f"{YELLOW}Number of recent lines (default 5): {NC}").strip()
+                count = int(lines) if lines.isdigit() else 5
                 with open(LOG_FILE, "r") as f:
                     all_lines = f.readlines()
                 print(f"\n{GRAY}┌─{BLUE}tail -n {count} {LOG_FILE}{GRAY}──────────────────────────────────────────────────┐{NC}")
