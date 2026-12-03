@@ -530,12 +530,12 @@ Security Considerations
 
 #### 🐧 Linux / macOS
 ```bash
-git clone https://github.com && cd AquaOS && bash AquaOS.sh
+git clone https://github.com/MrY0957/AquaOS && cd AquaOS && bash AquaOS.sh
 ```
 
 #### 🪟 Windows (CMD / PowerShell)
 ```cmd
-git clone https://github.com && cd AquaOS && AquaOS.bat
+git clone https://github.com/MrY0957/AquaOS && cd AquaOS && AquaOS.bat
 ```
 🐧 Note (Linux-Native Project):** AquaOS is specifically built for **Linux / Unix** environments, as its system monitoring module executes native Linux commands (`free`, `df`, `ps`, `uname`).
 
