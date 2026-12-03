@@ -54,25 +54,42 @@ def unix_monitor(rover=None):
             print(f"{GRAY}│ {WHITE}Disk : {make_bar(18, 36, MAGENTA)}  {CYAN}18% (2.0 GB Cap){NC}           {GRAY}│{NC}")
             print(f"{GRAY}└──────────────────────────────────────────────────────────────────────────┘{NC}")
 
-        # 3. ps -> Active AquaOS Kernel & Rover Processes
+       
+        # 3. ps -> AquaOS Process Monitor
         elif sub == "ps":
-            print(f"\n{GRAY}┌─{GREEN}proc (Active AquaOS Kernel & Rover Tasks){GRAY}───────────────────────────────┐{NC}")
-            print(f"{GRAY}│ {WHITE}{'PID':<7} {'USER':<10} {'STAT':<7} {'MEM':<8} {'COMMAND':<36}{GRAY}│{NC}")
-            print(f"{GRAY}├──────────────────────────────────────────────────────────────────────────┤{NC}")
-            procs = [
-                ("101", "aquaos", "S", "42MB", "python3 main.py (AquaOS Kernel)"),
-                ("102", "aquaos", "S", "24MB", "battery_manager.service"),
-                ("103", "aquaos", "S", "30MB", "sensor_manager.daemon"),
-                ("104", "aquaos", "S", "32MB", "emergency_handler.watchdog"),
-            ]
-            if rover and rover.tasks:
-                for idx, task in enumerate(rover.tasks, start=105):
-                    st = "T" if rover.is_paused else "R"
-                    procs.append((str(idx), "aquaos", st, "24MB", f"task_worker: {task}"))
 
-            for pid, user, st, mem, cmd in procs:
-                st_color = YELLOW if st == "T" else GREEN
-                print(f"{GRAY}│ {CYAN}{pid:<7} {WHITE}{user:<10} {st_color}{st:<7} {MAGENTA}{mem:<8} {WHITE}{cmd:<36}{GRAY}│{NC}")
+            print(f"\n{GRAY}┌─{GREEN}AquaOS Process Monitor{GRAY}─────────────────────────────────────────────┐{NC}")
+            print(f"{WHITE}{'PID':<7} {'USER':<10} {'STAT':<12} {'MEM':<8} {'COMMAND':<30}{NC}")
+            print(f"{GRAY}├──────────────────────────────────────────────────────────────────────────┤{NC}")
+
+            # AquaOS Kernel
+            print(f"{CYAN}{'101':<7} {'aquaos':<10} {'RUNNING':<12} {'42MB':<8} {'AquaOS Kernel':<30}{NC}")
+
+            # Rover Tasks
+            if rover and rover.tasks:
+
+                for idx, task in enumerate(rover.tasks, start=102):
+
+                    if task in rover.waiting_tasks:
+                        status = "WAITING"
+
+                    elif task in rover.running_tasks:
+                        status = "RUNNING"
+
+                    else:
+                        status = "READY"
+
+                    unit = rover._get_rover_unit(task)
+
+                    print(
+                        f"{YELLOW}{idx:<7} {'aquaos':<10} "
+                        f"{status:<12} {'24MB':<8} "
+                        f'{task + " (" + unit + ")":<30}{NC}'
+                    )
+
+            else:
+                print(f"{GRAY}No active Rover processes.{NC}")
+
             print(f"{GRAY}└──────────────────────────────────────────────────────────────────────────┘{NC}")
 
         # 4. uptime -> AquaOS System Uptime & Battery Load
