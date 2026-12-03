@@ -584,9 +584,7 @@ An educational project exploring the connection between Python software systems 
 
 [![GitHub](https://img.shields.io/badge/GitHub-MrY0957-181717?style=for-the-badge&logo=github)](https://github.com/MrY0957)
 [![Repository](https://img.shields.io/badge/Repository-AquaOS-0077B6?style=for-the-badge&logo=github)](https://github.com/MrY0957/AquaOS)
-[![LinkedIn](https://shields.io)](https://linkedin.com/in/ali0903y)
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ali0903y-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ali0903y)
 
 <br>
 
