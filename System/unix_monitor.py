@@ -104,23 +104,66 @@ def unix_monitor(rover=None):
             print(f"{GRAY}└──────────────────────────────────────────────────────────────────────────┘{NC}")
 
         # 5. grep -> Search Mission Logs
+        
         elif sub == "grep":
+
             if not os.path.exists(LOG_FILE):
-                print(f"{RED}[Error] '{LOG_FILE}' does not exist yet!{NC}")
-            else:
-                keyword = input(f"{YELLOW}Search keyword in {LOG_FILE}: {NC}").strip().lower()
+                print("Mission log file not found!")
+                continue
+
+            search_options = {
+                "1": ("Rover Deployment", "Rover deployed"),
+                "2": ("Task Added", "Task added"),
+                "3": ("Mission Started", "Mission Started"),
+                "4": ("Mission Resumed", "Mission Resumed"),
+                "5": ("Waiting Tasks", "WAITING"),
+                "6": ("Mission Completed", "100% completed"),
+                "7": ("Mission Paused", "Mission Paused")
+            }
+
+            print("\n===== Mission Log Search =====")
+
+            for key, (label, keyword) in search_options.items():
+                print(f"{key}. {label}")
+
+            print("8. Custom Keyword")
+            print("9. Back")
+
+            search_choice = input("\nSelect Option: ").strip()
+
+            if search_choice == "9":
+                continue
+
+            if search_choice in search_options:
+                label, keyword = search_options[search_choice]
+
+            elif search_choice == "8":
+                keyword = input("Enter Custom Keyword: ").strip()
+
                 if not keyword:
-                    print(f"{RED}Keyword cannot be empty!{NC}")
-                else:
-                    with open(LOG_FILE, "r") as f:
-                        matches = [line.strip() for line in f if keyword in line.lower()]
-                    print(f"\n{GRAY}┌─{BLUE}grep results for '{keyword}'{GRAY}─────────────────────────────────────────────┐{NC}")
-                    if matches:
-                        for m in matches:
-                            print(f"{GREEN}  » {WHITE}{m}{NC}")
-                    else:
-                        print(f"{YELLOW}  No matches found.{NC}")
-                    print(f"{GRAY}└──────────────────────────────────────────────────────────────────────────┘{NC}")
+                    print("Keyword cannot be empty!")
+                    continue
+
+            else:
+                print("Invalid choice!")
+                continue
+
+            results = []
+
+            with open(LOG_FILE, "r") as file:
+                for line in file:
+                    if keyword.lower() in line.lower():
+                        results.append(line.strip())
+
+            print(f"\n===== Search Results: {keyword} =====")
+
+            if results:
+                for result in results:
+                    print(result)
+
+                print(f"\nTotal Results Found: {len(results)}")
+            else:
+                print("No matches found.")
 
         # 6. tail -> View Recent Mission Logs
         elif sub == "tail":
