@@ -26,11 +26,11 @@ that demonstrates core Operating System concepts through modular mission managem
 ### 🐠 Underwater Mission Simulation Meets Real Linux System Monitoring
 
 </div>
+
 ## 📊 Project Presentation
 
-[![View Live Slideshow](https://shields.io)](https://1drv.ms/p/c/f78f928478210231/IQQf1Irlh7i-SYI5Oqaq18jiAZOytrCoxQTa26pkxts9dM4?wdAr=1.7777777777777777)
-
-> Click **View Live Slideshow** to launch the presentation directly in your browser without downloading.
+> ### 🖥️ [▶️ Click Here to Launch Live Slideshow](https://1drv.ms/p/c/f78f928478210231/IQQf1Irlh7i-SYI5Oqaq18jiAZOytrCoxQTa26pkxts9dM4?wdAr=1.7777777777777777)
+> *Opens the full-screen presentation directly in your browser without downloading.*
 
 ## 01. Abstraction
 
