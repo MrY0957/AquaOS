@@ -22,6 +22,11 @@ A lightweight, single-file Bash Shell Script implementation of **AquaOS** that d
 ---
 </div>
 
+## 📊 Project Presentation
+> ### 🎨 [▶️ Launch Full-Screen Live Slideshow (Canva)]([https://www.canva.com/design/DAHcyXmlXhk/XUsgS6W7HTdX7hlQ18Ce5A/view](https://www.canva.com/design/DAHcyXmlXhk/XUsgS6W7HTdX7hlQ18Ce5A/view))
+> *Opens directly in clean and fast full-screen slideshow mode without the Canva editor.*
+
+
 ## 01. Abstraction
 
 **AquaOS (Bash Edition)** eliminates high-level language runtimes and wrapper modules by interacting directly with the Linux/Unix shell kernel. Packaged cleanly inside a single executable script (`run.sh`), it combines simulated underwater ROV (Remotely Operated Vehicle) missions with live host system diagnostics.
