@@ -1,3 +1,5 @@
+<div align= "center">
+    
 # 🌊 AquaOS — Bash Shell Script Edition
 
 ### Adaptive Underwater Mission Operating Environment System (Mini Shell)
@@ -6,19 +8,19 @@
 
 A lightweight, single-file Bash Shell Script implementation of **AquaOS** that demonstrates core Operating System concepts—process creation (`PID`), concurrency (`wait`), priority scheduling (`sort`), and resource limits—alongside real-time Unix host monitoring.
 
-[![Shell](https://shields.io)](https://gnu.org)
-[![Platform](https://shields.io)](https://kernel.org)
-[![Interface](https://shields.io)]()
-[![Project](https://shields.io)]()
+[![Shell](https://img.shields.io/badge/GNU-GNU)](https://gnu.org)
+[![Platform](https://img.shields.io/badge/Platform-platform?style=flat&color=blue)](https://kernel.org)
+[![Interface](https://img.shields.io/badge/INTERFACE-interface?style=flat&color=black)]()
+[![Project](https://img.shields.io/badge/AquaOS-project?style=flat&color=orange)]()
 
-[![GitHub Repo](https://shields.io)](https://github.com/MrY0957)
-[![Last Commit](https://shields.io)](https://github.com)
-[![Repo Size](https://shields.io)](https://github.com)
-[![License](https://shields.io)]()
-
+[![GitHub Repo](https://img.shields.io/badge/GitHub-MrY0957%2FAquaOS-181717?style=flat&logo=github)](https://github.com/MrY0957/AquaOS)
+[![Last Commit](https://img.shields.io/github/last-commit/MrY0957/AquaOS?style=flat&color=blue)](https://github.com/MrY0957/AquaOS/commits/main)
+[![Repo Size](https://img.shields.io/github/repo-size/MrY0957/AquaOS?style=flat&color=success)](https://github.com/MrY0957/AquaOS/Bash-Shell-Script)
+[![License](https://img.shields.io/badge/License-Not%20Specified-lightgrey?style=flat)]()
 
 
 ---
+</div>
 
 ## 01. Abstraction
 
@@ -84,22 +86,20 @@ flowchart TD
 
 ### Clone & Run
 ```bash
-git clone https://github.com
+git clone https://github.com/MrY0957/AquaOS
 cd AquaOS/Bash-Shell-Script
-chmod +x run.sh
+chmod u+x run.sh
 ./run.sh
 ```
-
-> **💡 Tip (Linux):** Once inside the `Bash-Shell-Script` folder, you can also **right-click `run.sh` and select "Run as a Program" / "Run in Console"** to launch the AquaOS Mini Shell directly without manually opening the terminal.
+> **💡 Tip:** Once inside the `Bash-Shell-Script` folder, you can also **right-click `run.sh` and select "Run as a Program" / "Run in Console"** to launch the AquaOS Mini Shell directly without manually opening the terminal.
 ---
 
 ## 06. Technologies & Tools Used
-
-![GNU Bash](https://shields.io)
-![Linux](https://shields.io)
-![Terminal](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+![GNU Bash](https://img.shields.io/badge/GNU-GNU?style=flat)
+![Linux](https://img.shields.io/badge/Arch%2fLinux-linux?style=flat&color=orange)
+![Terminal](https://img.shields.io/badge/Terminal-terminal?style=flat&color=black)
+![Git](https://img.shields.io/badge/GIT-git?style=flat&color=black)
+![GitHub](https://img.shields.io/badge/GitHub-github?style=flat&color=white)
 
 ---
 ## 👨‍💻 Author
