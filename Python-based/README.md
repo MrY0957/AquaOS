@@ -32,9 +32,6 @@ that demonstrates core Operating System concepts through modular mission managem
 > ### 🖥️ [▶️ Click Here to Launch Live Slideshow](https://1drv.ms/p/c/f78f928478210231/IQQf1Irlh7i-SYI5Oqaq18jiAZOytrCoxQTa26pkxts9dM4?wdAr=1.7777777777777777)
 > *Opens the full-screen presentation directly in your browser without downloading.*
 
-> ### 🎨 [▶️ Launch Full-Screen Live Slideshow (Canva)](https://www.canva.com/design/DAHcyXmlXhk/XUsgS6W7HTdX7hlQ18Ce5A/view)
-> *Opens directly in clean and fast full-screen slideshow mode without the Canva editor.*
-
 ## 01. Abstraction
 
 **AquaOS (Adaptive Underwater Mission Operating Environment System)** is a lightweight, modular Python-based operating environment designed to simulate underwater exploration and operational missions.
